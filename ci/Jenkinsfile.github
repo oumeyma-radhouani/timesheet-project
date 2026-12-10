@@ -1,0 +1,16 @@
+// Chap4-GitHub-nomprenom-classe
+pipeline {
+    agent any
+    stages {
+        stage('GIT') {
+            steps {
+                git branch: 'master', url: 'https://github.com/oumeyma-radhouani/timesheet-project.git'
+            }
+        }
+        stage('COMPILATION') {
+            steps {
+                sh 'mvn clean compile'
+            }
+        }
+    }
+}

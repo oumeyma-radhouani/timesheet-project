@@ -1,0 +1,11 @@
+// Chap4-Maven-nomprenom-classe  (workspace already contains the project)
+pipeline {
+    agent any
+    stages {
+        stage('Maven') {
+            steps {
+                sh 'mvn clean compile'
+            }
+        }
+    }
+}
